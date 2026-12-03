@@ -3,12 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hongyi Su | PhD Candidate in Geophysics</title>
+  <meta name="description" content="Personal academic website of Hongyi Su, PhD candidate in Geophysics at Université Grenoble Alpes (ISTerre) and ASNR. Computational seismology, near-fault ground motion, dynamic rupture modelling, and Bayesian inference.">
 
-  <title>Hongyi Su | Geophysics Researcher</title>
-
-  <meta name="description" content="Personal academic website of Hongyi Su, PhD candidate in Geophysics at Université Grenoble Alpes (ISTerre) and ASNR. Research interests include earthquake source mechanics, physics-based ground motion modelling, Bayesian inference, and HPC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
+    :root {
+      --navy: #102138;
+      --navy-light: #1a3354;
+      --teal: #1d747e;
+      --teal-soft: #e6f4f5;
+      --terracotta: #c45530;
+      --terracotta-soft: #fdf0eb;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #526071;
+      --border: #e2e8f0;
+      --shadow: 0 6px 24px rgba(16, 33, 56, 0.06);
+      --radius: 14px;
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -20,18 +38,21 @@
     }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: #262626;
-      background-color: #f5f7fa;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
 
     a {
-      color: #1d5fa7;
+      color: var(--teal);
       text-decoration: none;
+      transition: color 0.2s ease;
     }
 
     a:hover {
+      color: var(--terracotta);
       text-decoration: underline;
     }
 
@@ -40,768 +61,1165 @@
       position: sticky;
       top: 0;
       z-index: 1000;
-      background-color: #ffffff;
-      border-bottom: 1px solid #ddd;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      background: rgba(16, 33, 56, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     }
 
-    .nav-container {
-      max-width: 1100px;
-      margin: auto;
-      padding: 15px 25px;
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 14px 24px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 16px;
     }
 
-    .nav-name {
-      font-size: 20px;
-      font-weight: bold;
-      color: #222;
+    .nav-brand {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-brand span {
+      font-weight: 400;
+      color: #94a3b8;
+      font-size: 13px;
     }
 
     .nav-links {
       display: flex;
-      gap: 18px;
       list-style: none;
+      gap: 22px;
+      flex-wrap: wrap;
     }
 
     .nav-links a {
-      color: #333;
-      font-size: 14px;
+      color: #cbd5e1;
+      font-size: 13.5px;
       font-weight: 500;
     }
 
-    /* Hero */
-    header {
-      background-color: #ffffff;
-      padding: 80px 25px;
-      border-bottom: 1px solid #e5e5e5;
+    .nav-links a:hover {
+      color: #ffffff;
+      text-decoration: none;
     }
 
-    .hero {
-      max-width: 1100px;
-      margin: auto;
+    /* Hero Banner (Slide 1 Style) */
+    header.hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #162e4d 65%, #193b54 100%);
+      color: #ffffff;
+      padding: 68px 24px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header.hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -120px;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(29, 116, 126, 0.25) 0%, rgba(16, 33, 56, 0) 70%);
+      pointer-events: none;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      margin-bottom: 42px;
     }
 
     .profile-photo {
-      width: 180px;
-      height: 180px;
-      object-fit: cover;
+      width: 148px;
+      height: 148px;
       border-radius: 50%;
-      border: 4px solid #ffffff;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-      margin-bottom: 25px;
+      object-fit: cover;
+      border: 4px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+      flex-shrink: 0;
+      background-color: var(--navy-light);
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #7dd3fc;
+      margin-bottom: 10px;
     }
 
     .hero h1 {
-      font-size: 48px;
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: 19px;
+      color: #e2e8f0;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .hero-affil {
+      font-size: 15px;
+      color: #94a3b8;
+      margin-bottom: 18px;
+    }
+
+    .hero-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+
+    .hero-contacts a {
+      color: #93c5fd;
+    }
+
+    .hero-contacts a:hover {
+      color: #ffffff;
+    }
+
+    /* 3 Focus Cards in Hero */
+    .hero-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .hero-pillar {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-top: 3px solid var(--teal);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .hero-pillar.accent-orange {
+      border-top-color: var(--terracotta);
+    }
+
+    .hero-pillar.accent-blue {
+      border-top-color: #60a5fa;
+    }
+
+    .hero-pillar-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 6px;
+    }
+
+    .hero-pillar-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.45;
+    }
+
+    /* Main Sections */
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+
+    .section-header {
+      margin-bottom: 24px;
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    .section-kicker.orange {
+      color: var(--terracotta);
+    }
+
+    .section-title {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .section-subtitle {
+      font-size: 16px;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    /* 3-Column Profile Pillars */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .pillar-card {
+      border-top: 4px solid var(--navy);
+    }
+
+    .pillar-card.teal {
+      border-top-color: var(--teal);
+    }
+
+    .pillar-card.orange {
+      border-top-color: var(--terracotta);
+    }
+
+    .pillar-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
       margin-bottom: 10px;
-      color: #1f2933;
     }
 
-    .hero h2 {
-      font-size: 22px;
-      font-weight: normal;
-      color: #555;
-      margin-bottom: 20px;
+    .pillar-card p {
+      font-size: 14.5px;
+      color: var(--muted);
     }
 
-    .research-keywords {
-      font-size: 17px;
-      color: #1d5fa7;
-      margin-bottom: 25px;
+    /* Horizontal 4-Country Academic Timeline (Slide 2 Style) */
+    .timeline-wrapper {
+      margin-top: 32px;
+      position: relative;
+    }
+
+    .timeline-track {
+      height: 5px;
+      background: #cbd5e1;
+      border-radius: 99px;
+      margin: 0 10% 0;
+      position: relative;
+      top: 14px;
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .timeline-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .timeline-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 4px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(16, 33, 56, 0.25);
+      margin-bottom: 16px;
+    }
+
+    .timeline-dot.teal {
+      background: var(--teal);
+    }
+
+    .timeline-dot.orange {
+      background: var(--terracotta);
+    }
+
+    .timeline-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      width: 100%;
+      height: 100%;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .timeline-meta {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 6px;
+    }
+
+    .timeline-meta.orange {
+      color: var(--terracotta);
+    }
+
+    .timeline-card h4 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .timeline-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    /* Slide-Style Research Showcases (Slides 3, 4, 5) */
+    .research-block {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    .research-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .research-split {
+      display: grid;
+      grid-template-columns: 1.85fr 1fr;
+      gap: 28px;
+      margin-top: 22px;
+      align-items: start;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--teal);
+    }
+
+    .bullet-list.orange li::before {
+      background: var(--terracotta);
+    }
+
+    .bullet-list strong {
+      color: var(--navy);
+    }
+
+    .side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .side-box {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--navy);
+    }
+
+    .side-box.teal {
+      border-left-color: var(--teal);
+    }
+
+    .side-box.orange {
+      border-left-color: var(--terracotta);
+    }
+
+    .side-box-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .side-box ul {
+      padding-left: 16px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .side-box li {
+      margin-bottom: 6px;
+    }
+
+    .side-box li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* KPI Strip (Slide 5 Mount Meager Style) */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 22px 0 24px;
+    }
+
+    .kpi-card {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 20px 16px;
+      text-align: center;
+      border-bottom: 3px solid var(--navy);
+    }
+
+    .kpi-card.teal {
+      border-bottom-color: var(--teal);
+    }
+
+    .kpi-card.orange {
+      border-bottom-color: var(--terracotta);
+    }
+
+    .kpi-num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .kpi-card.teal .kpi-num {
+      color: var(--teal);
+    }
+
+    .kpi-card.orange .kpi-num {
+      color: var(--terracotta);
+    }
+
+    .kpi-label {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 6px;
       font-weight: 500;
     }
 
-    .hero p {
-      max-width: 800px;
-      font-size: 17px;
-      color: #444;
-    }
-
-    .contact-info {
-      margin-top: 25px;
-      line-height: 1.9;
-      font-size: 15px;
-    }
-
-    /* Main */
-    main {
-      max-width: 1100px;
-      margin: auto;
-      padding: 50px 25px;
-    }
-
-    section {
-      background-color: #ffffff;
-      padding: 35px;
-      margin-bottom: 30px;
-      border-radius: 8px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-    }
-
-    section h2 {
-      font-size: 28px;
-      margin-bottom: 25px;
-      color: #1f2933;
-      border-bottom: 2px solid #1d5fa7;
-      padding-bottom: 8px;
-    }
-
-    section h3 {
-      font-size: 20px;
-      margin-bottom: 8px;
-      color: #333;
-    }
-
-    section p + p {
+    /* Capabilities Cards (Slide 6 Style) */
+    .cap-card ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
       margin-top: 14px;
     }
 
-    /* Timeline */
-    .timeline-item {
-      margin-bottom: 30px;
-      padding-left: 20px;
-      border-left: 3px solid #1d5fa7;
+    .cap-card li {
+      font-size: 14px;
+      color: var(--muted);
+      padding-left: 14px;
+      position: relative;
     }
 
-    .timeline-date {
-      font-weight: bold;
-      color: #1d5fa7;
-      font-size: 15px;
+    .cap-card li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--teal);
     }
 
-    .timeline-title {
-      font-size: 19px;
-      font-weight: bold;
-      margin-top: 4px;
+    .cap-card.orange li::before {
+      color: var(--terracotta);
     }
 
-    .timeline-place {
-      color: #555;
-      font-style: italic;
-      margin-bottom: 8px;
+    .cap-card li strong {
+      color: var(--navy);
     }
 
-    .thesis {
-      margin-top: 8px;
-      padding: 10px 15px;
-      background-color: #f1f5f9;
-      border-radius: 5px;
-      font-size: 15px;
+    /* Track Record Split (Slide 7 Style) */
+    .track-split {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 24px;
+      align-items: start;
     }
 
-    /* Research Projects */
-    .project {
-      margin-bottom: 30px;
-      padding: 22px;
-      background-color: #f8fafc;
-      border-left: 4px solid #1d5fa7;
-      border-radius: 5px;
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 14px;
     }
 
-    .project:last-child {
-      margin-bottom: 0;
+    .pub-item {
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
     }
 
-    .project h3 {
-      color: #1d5fa7;
-    }
-
-    .project p {
-      margin-top: 8px;
-    }
-
-    .tags {
-      margin-top: 12px;
-    }
-
-    .tag {
-      display: inline-block;
-      background-color: #e8f0f8;
-      color: #1d5fa7;
-      padding: 4px 10px;
-      margin: 3px 4px 3px 0;
-      border-radius: 12px;
-      font-size: 12px;
-    }
-
-    /* Publications */
-    .publication {
-      margin-bottom: 22px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid #eee;
-    }
-
-    .publication:last-child {
+    .pub-item:last-child {
       border-bottom: none;
-      margin-bottom: 0;
       padding-bottom: 0;
     }
 
-    .publication strong {
-      color: #222;
+    .pub-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
     }
 
-    /* Lists */
-    ul {
-      padding-left: 25px;
+    .pub-badge.teal {
+      background: var(--teal-soft);
+      color: var(--teal);
     }
 
-    li {
+    .pub-badge.orange {
+      background: var(--terracotta-soft);
+      color: var(--terracotta);
+    }
+
+    .pub-title {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .compact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 12px;
+    }
+
+    .compact-list li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .compact-list strong {
+      color: var(--navy);
+    }
+
+    .year-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--terracotta);
+      min-width: 72px;
+    }
+
+    /* Closing Contact Banner (Slide 8 Style) */
+    footer.closing {
+      background: linear-gradient(135deg, var(--navy) 0%, #162e4d 100%);
+      color: #ffffff;
+      padding: 56px 24px 36px;
+    }
+
+    .closing-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .closing h2 {
+      font-size: 32px;
+      font-weight: 800;
       margin-bottom: 10px;
     }
 
-    /* Awards */
-    .award {
-      margin-bottom: 15px;
+    .closing p {
+      color: #cbd5e1;
+      max-width: 560px;
+      font-size: 15.5px;
     }
 
-    .award-year {
-      font-weight: bold;
-      color: #1d5fa7;
-    }
-
-    /* Skills */
-    .skill-group {
-      margin-bottom: 20px;
-    }
-
-    .skill-group:last-child {
-      margin-bottom: 0;
-    }
-
-    .skill-group strong {
-      display: block;
-      margin-bottom: 5px;
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 30px;
-      background-color: #1f2933;
-      color: #ffffff;
+    .closing-details {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 20px 24px;
       font-size: 14px;
+      line-height: 1.9;
+      color: #e2e8f0;
     }
 
-    /* Mobile */
-    @media (max-width: 768px) {
-      .nav-container {
+    .closing-details a {
+      color: #93c5fd;
+    }
+
+    .copyright {
+      max-width: 1180px;
+      margin: 20px auto 0;
+      font-size: 13px;
+      color: #94a3b8;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-pillars,
+      .grid-3,
+      .timeline-grid,
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .timeline-track {
+        display: none;
+      }
+
+      .research-split,
+      .track-split {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-inner {
         flex-direction: column;
-        gap: 10px;
+        align-items: flex-start;
       }
 
       .nav-links {
-        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .hero-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .hero-contacts {
         justify-content: center;
-        gap: 12px;
       }
 
       .hero h1 {
-        font-size: 36px;
+        font-size: 34px;
       }
 
-      .hero h2 {
-        font-size: 19px;
+      .hero-pillars,
+      .grid-3,
+      .timeline-grid,
+      .kpi-grid {
+        grid-template-columns: 1fr;
       }
 
-      section {
-        padding: 25px;
+      .research-block {
+        padding: 22px;
       }
     }
   </style>
 </head>
-
 <body>
 
   <!-- Navigation -->
   <nav>
-    <div class="nav-container">
-      <div class="nav-name">Hongyi Su</div>
-
+    <div class="nav-inner">
+      <div class="nav-brand">
+        Hongyi Su <span>| Geophysics</span>
+      </div>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
+        <li><a href="#profile">Profile</a></li>
         <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#awards">Awards</a></li>
-        <li><a href="#leadership">Leadership</a></li>
-        <li><a href="#training">Training</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#track-record">Track Record</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <header>
-    <div class="hero">
-      <img src="profile.jpg" alt="Hongyi Su" class="profile-photo">
-
-      <h1>Hongyi Su</h1>
-
-      <h2>PhD Candidate in Geophysics | Computational Seismology (M.Sc., B.Sc., B.Eng.)</h2>
-
-      <div class="research-keywords">
-        Seismic Source Mechanics · Near-Fault Ground Motion · Physics-Based &amp; Stochastic Rupture Modelling · Bayesian Inference
+  <!-- Hero Banner -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <img src="profile.jpg" alt="Hongyi Su" class="profile-photo">
+        <div>
+          <span class="hero-eyebrow">Computational &amp; Observational Seismology</span>
+          <h1>Hongyi Su</h1>
+          <div class="hero-subtitle">PhD Candidate in Geophysics (M.Sc., B.Sc., B.Eng.)</div>
+          <div class="hero-affil">Université Grenoble Alpes (ISTerre) • ASNR, France</div>
+          <div class="hero-contacts">
+            <span>📧 <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a></span>
+            <span>📧 <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">hongyi.su@univ-grenoble-alpes.fr</a></span>
+            <span>📞 +33 (0) 7 88 10 96 64</span>
+            <span>📍 Gières / Grenoble, France</span>
+          </div>
+        </div>
       </div>
 
-      <p>
-        Welcome to my personal academic website. I am a PhD candidate in Geophysics
-        at Université Grenoble Alpes (ISTerre) and ASNR, working on physics-based
-        near-fault ground motion prediction, probabilistic seismic hazard, site effects,
-        and regional-scale wave propagation.
-      </p>
-
-      <div class="contact-info">
-        📍 ISTerre, Bureau 352, Risk Team<br>
-        1381, rue de la Piscine, 38610 Gières, France<br>
-
-        📧 <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a> |
-        <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">hongyi.su@univ-grenoble-alpes.fr</a><br>
-
-        📞 +33 (0) 7 88 10 96 64
+      <div class="hero-pillars">
+        <div class="hero-pillar accent-blue">
+          <div class="hero-pillar-label">Focus</div>
+          <div class="hero-pillar-text">Seismic Source Mechanics &amp; Near-Fault Ground Motion</div>
+        </div>
+        <div class="hero-pillar">
+          <div class="hero-pillar-label">Methods</div>
+          <div class="hero-pillar-text">Physics-Based Dynamic Rupture, Stochastic Kinematic Modelling &amp; Bayesian Inference</div>
+        </div>
+        <div class="hero-pillar accent-orange">
+          <div class="hero-pillar-label">Base</div>
+          <div class="hero-pillar-text">ISTerre Lab, Université Grenoble Alpes &amp; ASNR, France</div>
+        </div>
       </div>
     </div>
   </header>
 
   <main>
 
-    <!-- About -->
-    <section id="about">
-      <h2>About Me</h2>
+    <!-- Profile & 4-Country Academic Journey -->
+    <section id="profile">
+      <div class="section-header">
+        <div class="section-kicker">Profile &amp; Background</div>
+        <h2 class="section-title">An International Path in Computational &amp; Observational Seismology</h2>
+        <p class="section-subtitle">
+          Bridging academic research at <a href="https://www.isterre.fr/" target="_blank" rel="noopener noreferrer">ISTerre</a> and nuclear seismic safety expertise at <a href="https://recherche-expertise.asnr.fr/" target="_blank" rel="noopener noreferrer">ASNR (BERSSIN)</a>.
+        </p>
+      </div>
 
-      <p>
-        Hello! My name is Hongyi Su. I am a PhD candidate at the
-        <a href="https://recherche-expertise.asnr.fr/" target="_blank" rel="noopener noreferrer">
-          Autorité de sûreté nucléaire et de radioprotection (ASNR)
-        </a>
-        in Fontenay-aux-Roses, France, within the
-        <a href="https://recherche-expertise.asnr.fr/recherche/bureau-devaluation-risques-sismiques-pour-surete-installations-berssin" target="_blank" rel="noopener noreferrer">
-          Bureau d’évaluation des risques sismiques pour la sûreté des installations (BERSSIN)
-        </a>,
-        in collaboration with the
-        <a href="https://www.isterre.fr/" target="_blank" rel="noopener noreferrer">
-          ISTerre laboratory
-        </a>
-        at Université Grenoble Alpes.
-      </p>
-
-      <p>
-        My academic path spans four countries—China, Canada, Germany, and France—combining
-        computational and observational seismology. My doctoral research focuses on
-        near-fault ground motion (NFGM) for the extremely shallow 2019 Mw 4.9 Le Teil,
-        France earthquake. Using physics-based dynamic rupture and stochastic kinematic
-        rupture simulations coupled with local velocity models, I generate thousands of
-        synthetic seismograms and integrate them within a Bayesian framework alongside
-        non-instrumental in-situ observations (such as graveslab displacements 100 meters
-        from the fault) to reconstruct near-fault shaking levels.
-      </p>
-
-      <p>
-        Across my work, I bridge field-to-HPC workflows—from rapid-response volcano
-        seismic/DAS deployments and ERT surveys to 3D dynamic rupture simulations on
-        complex fault geometries, probabilistic seismic hazard benchmarking, high-performance
-        computing (HPC), and modern AI/LLM workflows.
-      </p>
-    </section>
-
-    <!-- Education -->
-    <section id="education">
-      <h2>Education</h2>
-
-      <div class="timeline-item">
-        <div class="timeline-date">October 2023 – 2027</div>
-        <div class="timeline-title">Doctor of Philosophy in Geophysics — Ongoing</div>
-        <div class="timeline-place">Université Grenoble Alpes (ISTerre) &amp; ASNR, Grenoble, France</div>
-        <div class="thesis">
-          <strong>Thesis:</strong>
-          Near-fault ground motion prediction, site effects and wave propagation
-          at regional scale for a shallow earthquake in southeastern France.
-          <br><br>
-          <strong>Director:</strong> Dr. Mathieu Causse (ISTerre)<br>
-          <strong>Co-supervisors:</strong>
-          Dr. Cécile Cornou (ISTerre),
-          Dr. Sébastien Hok (ASNR),
-          Dr. Céline Gélis (ASNR)
+      <div class="grid-3">
+        <div class="card pillar-card">
+          <h3>Physics-Based Modelling</h3>
+          <p>
+            3D dynamic and stochastic kinematic rupture simulations on complex fault geometries using SeisSol and high-performance computing (HPC) clusters.
+          </p>
+        </div>
+        <div class="card pillar-card teal">
+          <h3>Probabilistic Seismic Hazard</h3>
+          <p>
+            Combining large ensembles of numerical simulations with Bayesian inference, Ground-Motion Models (GMMs), and non-instrumental field data to quantify near-fault motion.
+          </p>
+        </div>
+        <div class="card pillar-card orange">
+          <h3>Field-to-HPC Versatility</h3>
+          <p>
+            Hands-on experience spanning rapid-response volcano seismic/DAS deployments and ERT field surveys to large-scale HPC supercomputing and modern AI/LLM workflows.
+          </p>
         </div>
       </div>
 
-      <div class="timeline-item">
-        <div class="timeline-date">November 2020 – February 2023</div>
-        <div class="timeline-title">Master of Science in Geophysics</div>
-        <div class="timeline-place">
-          Ludwig-Maximilians-Universität München (LMU) and Technische Universität München (TUM),
-          Munich, Germany
-        </div>
-        <div class="thesis">
-          <strong>Joint International Master's Program</strong> between the two German universities.
-          <br><br>
-          <strong>Master's Thesis:</strong>
-          Dynamic Rupture Modeling of the 2017 Mw 6.5 Botswana Intraplate
-          Earthquake using SeisSol.
-          <br><br>
-          <strong>Supervisors:</strong>
-          Prof. Dr. Alice-Agnes Gabriel and Prof. Dr. Max Moorkamp
-        </div>
-      </div>
+      <!-- Horizontal 4-Country Timeline -->
+      <div class="timeline-wrapper">
+        <div class="timeline-track"></div>
+        <div class="timeline-grid">
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">2015 – 2017 • China</div>
+              <h4>Southwest Petroleum Univ.</h4>
+              <p>B.Eng., Exploration Technology &amp; Engineering</p>
+            </div>
+          </div>
 
-      <div class="timeline-item">
-        <div class="timeline-date">September 2017 – June 2020</div>
-        <div class="timeline-title">Bachelor of Science in Geophysics, Minor in Mathematics</div>
-        <div class="timeline-place">University of Calgary, Calgary, Canada (Dean's List, GPA 3.94/4.00)</div>
-        <div class="thesis">
-          <strong>Bachelor's Thesis:</strong>
-          PSD Analysis for Seismic Data in Mount Meager Area.
-          <br><br>
-          <strong>Supervisor:</strong>
-          Prof. Dr. Hersh Gilbert
-        </div>
-      </div>
+          <div class="timeline-step">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">2017 – 2020 • Canada</div>
+              <h4>University of Calgary</h4>
+              <p>B.Sc., Geophysics (Minor: Mathematics)<br>Dean's List (3.94 / 4.00)</p>
+            </div>
+          </div>
 
-      <div class="timeline-item">
-        <div class="timeline-date">June 2015 – June 2017</div>
-        <div class="timeline-title">Bachelor of Engineering in Exploration Technology and Engineering</div>
-        <div class="timeline-place">Southwest Petroleum University, Chengdu, China</div>
+          <div class="timeline-step">
+            <div class="timeline-dot teal"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta">2020 – 2023 • Germany</div>
+              <h4>LMU &amp; TU Munich</h4>
+              <p>Joint M.Sc., Geophysics<br>Dynamic Rupture (SeisSol)</p>
+            </div>
+          </div>
+
+          <div class="timeline-step">
+            <div class="timeline-dot orange"></div>
+            <div class="timeline-card">
+              <div class="timeline-meta orange">2023 – 2027 • France</div>
+              <h4>Université Grenoble Alpes</h4>
+              <p>Ph.D., Geophysics (ISTerre / ASNR)<br>Near-Fault Ground Motion</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- Research -->
+    <!-- Research Showcases -->
     <section id="research">
-      <h2>Research Projects</h2>
+      <div class="section-header">
+        <div class="section-kicker orange">Research Portfolio</div>
+        <h2 class="section-title">Key Scientific Projects</h2>
+      </div>
 
-      <div class="project">
-        <h3>Near-Fault Ground Motion Modelling for the 2019 Mw 4.9 Le Teil, France Earthquake (PhD, 2023–2027)</h3>
-        <p>
-          Near-fault ground motion (NFGM) is critical for seismic risk assessment and nuclear
-          safety, yet near-source recordings are frequently absent—especially for shallow,
-          moderate-magnitude events. I build kinematically constrained dynamic rupture models
-          and stochastic kinematic rupture scenarios for the extremely shallow 2019 Mw 4.9
-          Le Teil earthquake, and have developed a Bayesian inference framework integrating
-          numerical simulations with non-instrumental in-situ observations and InSAR vertical
-          displacements. Simulated NFGM variability is benchmarked against empirical
-          Ground-Motion Models (GMMs) alongside regional wave propagation and site effects.
-        </p>
-        <div class="tags">
-          <span class="tag">Near-Fault Ground Motion</span>
-          <span class="tag">Dynamic &amp; Stochastic Rupture</span>
-          <span class="tag">Bayesian Inference</span>
-          <span class="tag">GMM Benchmarking</span>
-          <span class="tag">Site Effects</span>
-          <span class="tag">Wave Propagation</span>
+      <!-- PhD Research -->
+      <article class="research-block">
+        <div class="section-kicker orange">Current Research | PhD (2023 – 2027)</div>
+        <h3 style="font-size: 24px; color: var(--navy); margin-bottom: 4px;">
+          Near-Fault Ground Motion Modelling — 2019 Mw 4.9 Le Teil Earthquake
+        </h3>
+        <p style="font-size: 15px; color: var(--muted);">Context, Methodology &amp; Contributions</p>
+
+        <div class="research-split">
+          <ul class="bullet-list orange">
+            <li>
+              <strong>Challenge:</strong> Near-fault ground motion (NFGM) is critical for seismic risk and nuclear safety, yet near-source seismic recordings are frequently absent—especially for shallow, moderate-magnitude events.
+            </li>
+            <li>
+              <strong>Physics-Based Simulations:</strong> Built kinematically constrained dynamic rupture models and stochastic kinematic rupture scenarios for the extremely shallow 2019 Mw 4.9 Le Teil earthquake (southeastern France), generating thousands of synthetic seismograms.
+            </li>
+            <li>
+              <strong>Bayesian Reconstruction:</strong> Developed a Bayesian framework integrating numerical simulations with non-instrumental in-situ observations (such as graveslab displacements 100 m from the fault) and InSAR vertical displacements to reconstruct near-fault shaking levels.
+            </li>
+            <li>
+              <strong>Model Benchmarking:</strong> Evaluated simulated NFGM variability against empirical Ground-Motion Models (GMMs) alongside regional wave propagation and site effects.
+            </li>
+          </ul>
+
+          <div class="side-stack">
+            <div class="side-box">
+              <div class="side-box-title">Institutional Partners</div>
+              <ul>
+                <li>ISTerre Lab — Université Grenoble Alpes</li>
+                <li>ASNR (Autorité de sûreté nucléaire et de radioprotection)</li>
+                <li>Supervisors: M. Causse, C. Cornou, S. Hok, C. Gélis</li>
+              </ul>
+            </div>
+            <div class="side-box orange">
+              <div class="side-box-title">Key Outputs</div>
+              <ul>
+                <li>Best PhD Poster Award, IRSN 2024 (1st / 60 students)</li>
+                <li>Presented at AGU 2025, ESC 2026, ESG7 2026 &amp; NMEM 2024</li>
+                <li>Extended abstracts (Geo-INQUIRE Sicily 2025, ESG7 2026)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Master's Research -->
+      <article class="research-block">
+        <div class="section-kicker">Master's Thesis | LMU &amp; TU Munich (2020 – 2023)</div>
+        <h3 style="font-size: 24px; color: var(--navy); margin-bottom: 4px;">
+          Dynamic Rupture Modelling of the 2017 Mw 6.5 Botswana Earthquake
+        </h3>
+        <p style="font-size: 15px; color: var(--muted);">Investigating a Rare Intraplate Earthquake with SeisSol</p>
+
+        <div class="research-split">
+          <ul class="bullet-list">
+            <li>
+              <strong>Scientific Problem:</strong> The 2017 Mw 6.5 Botswana event was a rare, deep intraplate earthquake with uncertain fault geometry and rupture dynamics in a stable continental interior.
+            </li>
+            <li>
+              <strong>Fault Hypothesis Testing:</strong> Constructed 3D unstructured tetrahedral fault meshes to test fault-plane hypotheses derived from Moment Tensor (MT) inversion, cross-validated against relocated aftershock distributions.
+            </li>
+            <li>
+              <strong>Physics-Based Simulation:</strong> Ran high-resolution 3D dynamic rupture and regional wave propagation simulations using SeisSol on HPC infrastructure.
+            </li>
+            <li>
+              <strong>Observation Validation:</strong> Directly compared synthetic regional-scale ground motions with observed low-frequency seismic waveforms to constrain source parameters.
+            </li>
+          </ul>
+
+          <div class="side-stack">
+            <div class="side-box">
+              <div class="side-box-title">Tools &amp; Supervision</div>
+              <ul>
+                <li>Solver: SeisSol (3D dynamic rupture)</li>
+                <li>3D unstructured tetrahedral meshing</li>
+                <li>Supervisors: Prof. Dr. Alice-Agnes Gabriel &amp; Prof. Dr. Max Moorkamp</li>
+              </ul>
+            </div>
+            <div class="side-box teal">
+              <div class="side-box-title">Recognition &amp; Impact</div>
+              <ul>
+                <li>Presented at SSA 2023 (Vancouver) Physics-Based Ground Motion Modelling</li>
+                <li>LMU Study Scholarship (State of Bavaria, 6,500 EUR)</li>
+                <li>HLRS Advanced HPC Training for Computational Seismology</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Field Experience -->
+      <article class="research-block">
+        <div class="section-kicker">Field &amp; Observational Experience | University of Calgary (2017 – 2020)</div>
+        <h3 style="font-size: 24px; color: var(--navy); margin-bottom: 4px;">
+          Seismic Traveltime Tomography &amp; DAS Deployment at Mount Meager
+        </h3>
+        <p style="font-size: 15px; color: var(--muted);">Rapid-Response Volcano &amp; Geothermal Reservoir Characterization (Western Canada)</p>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-num">~60</div>
+            <div class="kpi-label">Portable Seismic Stations Deployed</div>
+          </div>
+          <div class="kpi-card teal">
+            <div class="kpi-num">3 km</div>
+            <div class="kpi-label">Distributed Acoustic Sensing (DAS) Cable</div>
+          </div>
+          <div class="kpi-card orange">
+            <div class="kpi-num">~7,200</div>
+            <div class="kpi-label">P-Wave Arrivals Manually Picked</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-num">3.94 / 4.0</div>
+            <div class="kpi-label">B.Sc. GPA (Dean's List, Minor in Math)</div>
+          </div>
+        </div>
+
+        <ul class="bullet-list">
+          <li>
+            <strong>Field Acquisition:</strong> Collaborated with Prof. Hersh Gilbert and Prof. Jan Dettmer on a rapid-response investigation into potential reactivation of the dormant Mount Meager volcanic complex.
+          </li>
+          <li>
+            <strong>Data Processing &amp; Inversion:</strong> Manually picked ~7,200 P-wave arrivals from passive seismic waveforms and inverted a background 1D P-wave velocity model to image the geothermal reservoir.
+          </li>
+          <li>
+            <strong>Undergraduate Thesis:</strong> Conducted Power Spectral Density (PSD) noise and signal analysis for seismic data across the Mount Meager monitoring network.
+          </li>
+          <li>
+            <strong>Competitive Funding:</strong> Supported by the PURE Research Fund (6,000 CAD) and Faculty of Science IDEAS Fund (2,500 CAD).
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Core Capabilities (Slide 6 Style) -->
+    <section id="capabilities">
+      <div class="section-header">
+        <div class="section-kicker">Core Capabilities</div>
+        <h2 class="section-title">Technical Toolkit: From Fault Physics to High-Performance Computing</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="card pillar-card cap-card">
+          <h3>Geophysical Modelling</h3>
+          <ul>
+            <li><strong>Seismic Source Modelling:</strong> Physics-based dynamic rupture (SeisSol) &amp; stochastic kinematic rupture.</li>
+            <li><strong>3D Meshing:</strong> Complex fault geometries and regional structural domains.</li>
+            <li><strong>Ground Motion &amp; Hazard:</strong> Strong motion simulation, GMM benchmarking, site effects.</li>
+            <li><strong>Inverse &amp; Statistical Methods:</strong> Bayesian inference frameworks, 1D traveltime tomography, PSD analysis.</li>
+          </ul>
+        </div>
+
+        <div class="card pillar-card teal cap-card">
+          <h3>Computing, HPC &amp; AI</h3>
+          <ul>
+            <li><strong>Programming:</strong> Python, MATLAB, C, C++, Linux / Bash shell scripting.</li>
+            <li><strong>HPC Supercomputing:</strong> TGCC CEA (Topaze supercomputer) &amp; HLRS Stuttgart computational seismology.</li>
+            <li><strong>Modern AI / LLMs:</strong> Teratec CEA &amp; NVIDIA End-to-End LLM Bootcamp (2025).</li>
+            <li><strong>Credentials:</strong> National Computer Rank Exam Level 4 (Highest, China).</li>
+          </ul>
+        </div>
+
+        <div class="card pillar-card orange cap-card orange">
+          <h3>Fieldwork &amp; Communication</h3>
+          <ul>
+            <li><strong>Field Operations:</strong> Portable seismic stations, 3 km DAS fiber deployment, ERT field surveys.</li>
+            <li><strong>Languages:</strong> Chinese (Native), English (C2), German (B1), French (A2).</li>
+            <li><strong>Mobility:</strong> EU Driver's License; adaptable across international teams.</li>
+            <li><strong>Collaboration:</strong> Academic–regulator bridge (UGA / ISTerre &amp; ASNR).</li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <div class="project">
-        <h3>Dynamic Rupture Modelling of the 2017 Mw 6.5 Botswana Earthquake (M.Sc., 2020–2023)</h3>
-        <p>
-          Investigated the rare, deep 2017 Mw 6.5 Botswana intraplate earthquake—an event
-          with uncertain fault geometry and rupture dynamics in a stable continental interior.
-          I constructed 3D unstructured tetrahedral fault meshes to test fault-plane hypotheses
-          derived from Moment Tensor (MT) inversion, cross-validated against relocated
-          aftershock distributions. Using SeisSol on HPC infrastructure, I ran high-resolution
-          3D dynamic rupture and regional wave propagation simulations, comparing synthetic
-          regional-scale ground motions directly against observed low-frequency seismic
-          waveforms to constrain source parameters.
-        </p>
-        <div class="tags">
-          <span class="tag">Dynamic Rupture</span>
-          <span class="tag">SeisSol</span>
-          <span class="tag">3D Tetrahedral Meshing</span>
-          <span class="tag">Intraplate Earthquake</span>
-          <span class="tag">HPC</span>
+    <!-- Track Record (Slide 7 Style) -->
+    <section id="track-record">
+      <div class="section-header">
+        <div class="section-kicker orange">Track Record</div>
+        <h2 class="section-title">Publications, Honors &amp; Community Engagement</h2>
+      </div>
+
+      <div class="track-split">
+        <!-- Left: Publications & Conferences -->
+        <div class="card">
+          <h3 style="font-size: 20px; color: var(--navy);">Selected Conferences, Extended Abstracts &amp; Reports</h3>
+          <div class="pub-list">
+            <div class="pub-item">
+              <span class="pub-badge orange">ESG7 2026 • Grenoble</span>
+              <span class="pub-title">A Bayesian Framework for Near-Fault Ground Motion Reconstruction from In-Situ Observations: Case Study of the 2019 Le Teil Earthquake.</span>
+              Su, H., Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (Poster / Extended Abstract, Oct 19–21, 2026).
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge orange">ESC 2026 • Istanbul</span>
+              <span class="pub-title">Near-Fault Ground Motion Variability for Low-to-Moderate-Magnitude, Shallow Earthquakes Based on Physics-Based Simulations (2019 Mw 4.9 Le Teil).</span>
+              Su, H., Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (Oral #1247, Sep 6–11, 2026).
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge teal">AGU 2025 • New Orleans</span>
+              <span class="pub-title">Near-Fault Ground Motion Generated by a Kinematically Constrained Dynamic Rupture Model for an Extremely Shallow Earthquake in Southeastern France.</span>
+              Su, H., Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (Dec 15–19, 2025).
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge teal">Geo-INQUIRE 2025 • Italy</span>
+              <span class="pub-title">Near-Fault Ground Motion Prediction for a Shallow Earthquake in Southeastern France.</span>
+              Extended abstract, Geo-INQUIRE Sicily Summer School (Aci Castello, Oct 16–23, 2025).
+              <a href="https://doi.org/10.13127/misc/99/32" target="_blank" rel="noopener noreferrer">DOI: 10.13127/misc/99/32</a>.
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge">NMEM 2024 • Slovakia</span>
+              <span class="pub-title">Near-Fault Ground Motion Prediction, Site Effects, and Wave Propagation at Regional Scale for a Shallow Earthquake in Southeastern France.</span>
+              Su, H., Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (Poster, Smolenice Castle, Jun 23–27, 2024).
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge">SSA 2023 • Vancouver</span>
+              <span class="pub-title">Physics-Based Ground Motion Simulation for the 2017 Mw 6.5 Botswana Intraplate Earthquake.</span>
+              Su, H., Gabriel, A. A., &amp; Moorkamp, M. (Poster, Oct 10–13, 2023).
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge">GSC 2020 • Report</span>
+              <span class="pub-title">The Garibaldi Volcanic Belt geothermal energy project – Mount Meager 2019 field program.</span>
+              Grasby, S. E., et al. (incl. Su, H.). Geological Survey of Canada,
+              <a href="https://doi.org/10.4095/326565" target="_blank" rel="noopener noreferrer">Open File 8732</a>.
+            </div>
+
+            <div class="pub-item">
+              <span class="pub-badge">AGU 2019 • San Francisco</span>
+              <span class="pub-title">A novel nodal seismic investigation into the Mt. Meager geothermal system.</span>
+              Gilbert, H., Su, H., Dettmer, J., &amp; Grasby, S. E. (Poster #T21F-0405, Dec 9–13, 2019).
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Honors, Leadership, Training -->
+        <div class="side-stack">
+          <div class="card">
+            <h3 style="font-size: 18px; color: var(--navy);">Honors &amp; Scholarships</h3>
+            <ul class="compact-list">
+              <li>
+                <span class="year-pill">2024</span>
+                <strong>Best PhD Student Poster Award</strong>, IRSN (1st among 60 students, 500 EUR).
+              </li>
+              <li>
+                <span class="year-pill">2022–2023</span>
+                <strong>LMU Study Scholarship</strong>, Federal State of Bavaria (6,500 EUR).
+              </li>
+              <li>
+                <span class="year-pill">2019–2020</span>
+                <strong>Dean's List</strong> (GPA 3.94/4.00), University of Calgary.
+              </li>
+              <li>
+                <span class="year-pill">2019–2020</span>
+                <strong>PURE Research Fund</strong> (6,000 CAD) &amp; <strong>IDEAS Fund</strong> (2,500 CAD), University of Calgary.
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 style="font-size: 18px; color: var(--navy);">Teaching, Leadership &amp; Outreach</h3>
+            <ul class="compact-list">
+              <li>
+                <span class="year-pill">2025–2026</span>
+                <strong>PhD Delegate:</strong> Representing doctoral researchers at ISTerre Lab, Grenoble.
+              </li>
+              <li>
+                <span class="year-pill">2025</span>
+                <strong>Teaching:</strong> Field survey ERT practicals for Geotechnical Engineering MSc students (INP Grenoble).
+              </li>
+              <li>
+                <span class="year-pill">2018–2020</span>
+                <strong>Mentoring:</strong> Science Mentorship Program, Science Fair Speaker &amp; Orientation Leader (UCalgary).
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 style="font-size: 18px; color: var(--navy);">Selected Training</h3>
+            <ul class="compact-list">
+              <li><span class="year-pill">2025</span> End-to-End LLM Bootcamp, Teratec CEA &amp; NVIDIA.</li>
+              <li><span class="year-pill">2024</span> Topaze Supercomputer Training, TGCC CEA &amp; FLE A2 (UGA).</li>
+              <li><span class="year-pill">2021</span> 2nd PRACE Advanced HPC for Computational Seismology, HLRS.</li>
+              <li><span class="year-pill">2020</span> IRIS Seismology Skill Building Workshop, USA.</li>
+            </ul>
+          </div>
         </div>
       </div>
-
-      <div class="project">
-        <h3>Seismic Traveltime Tomography &amp; DAS Deployment at Mount Meager (B.Sc., 2017–2020)</h3>
-        <p>
-          Collaborated with Prof. Hersh Gilbert and Prof. Jan Dettmer on a rapid-response
-          field investigation into the dormant Mount Meager volcanic complex and geothermal
-          reservoir in British Columbia, Canada. Field acquisition included deploying ~60
-          portable seismic stations and a 3 km Distributed Acoustic Sensing (DAS) fiber cable.
-          I manually picked ~7,200 P-wave arrivals from passive seismic waveforms, inverted a
-          background 1D P-wave velocity model to image the geothermal reservoir, and conducted
-          Power Spectral Density (PSD) noise and signal analysis across the monitoring network.
-        </p>
-        <div class="tags">
-          <span class="tag">Traveltime Tomography</span>
-          <span class="tag">DAS Deployment</span>
-          <span class="tag">PSD Analysis</span>
-          <span class="tag">Geothermal Exploration</span>
-          <span class="tag">Mount Meager</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications -->
-    <section id="publications">
-      <h2>Publications &amp; Conference Contributions</h2>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2026).
-        <em>
-          A Bayesian Framework for Near-Fault Ground Motion Reconstruction
-          from In-Situ Observations: Case Study of the 2019 Le Teil Earthquake. (Poster / Extended Abstract)
-        </em>
-        7th IASPEI / IAEE International Symposium on the Effects of Surface Geology on Seismic Motion (ESG7),
-        October 19–21, 2026, Grenoble, France.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2026).
-        <em>
-          Near-Fault Ground Motion Variability for Low-to-Moderate-Magnitude, Shallow Earthquakes Based on
-          Physics-Based Simulations: Case Study of the 2019 Mw 4.9 Le Teil Earthquake, France. (Oral #1247)
-        </em>
-        40th General Assembly of the European Seismological Commission (ESC2026),
-        September 6–11, 2026, Istanbul, Turkey.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2025).
-        <em>
-          Near-Fault Ground Motion Generated by a Kinematically Constrained Dynamic Rupture Model
-          for an Extremely Shallow Earthquake in Southeastern France.
-        </em>
-        American Geophysical Union (AGU) Fall Meeting 2025,
-        December 15–19, 2025, New Orleans, USA.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2025).
-        <em>
-          Near-Fault Ground Motion Prediction for a Shallow Earthquake in Southeastern France. (Extended Abstract)
-        </em>
-        Geo-INQUIRE Sicily Summer School 2025, October 16–23, 2025, Aci Castello, Italy.
-        <a href="https://doi.org/10.13127/misc/99/32" target="_blank" rel="noopener noreferrer">https://doi.org/10.13127/misc/99/32</a>.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2024).
-        <em>
-          Near-Fault Ground Motion Prediction, Site Effects, and Wave Propagation
-          at Regional Scale for a Shallow Earthquake in Southeastern France. (Poster)
-        </em>
-        Numerical Modeling of Earthquake Motions: Waves and Ruptures (NMEM) 2024 Workshop,
-        June 23–27, 2024, Smolenice Castle, Slovakia.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong>, Gabriel, A. A., &amp; Moorkamp, M. (2023).
-        <em>
-          Physics-Based Ground Motion Simulation for the 2017 Mw 6.5 Botswana
-          Intraplate Earthquake. (Poster)
-        </em>
-        Seismological Society of America (SSA) 2023 Future Directions: Physics-Based Ground Motion Modelling,
-        October 10–13, 2023, Vancouver, Canada.
-      </div>
-
-      <div class="publication">
-        Grasby, S. E., Ansari, S. M., Bryant, R., Calahorrano-Di Patre, A.,
-        Chen, Z., Craven, J. A., Dettmer, J., Gilbert, H., Hanneson, C.,
-        Harris, M., Hormozzade, F., Liu, J., Montezadian, D., Muhammad, M.,
-        Russell, J. K., Salvage, R. O., Savard, G., <strong>Su, H.</strong>,
-        Tschirhart, V., Unsworth, M. J., Vigouroux-Caillibot, N.,
-        Williams-Jones, G., &amp; Williamson, A. R. (2020).
-        <em>
-          The Garibaldi Volcanic Belt geothermal energy project –
-          Mount Meager 2019 field program. (Project Report)
-        </em>
-        Geological Survey of Canada,
-        <a href="https://doi.org/10.4095/326565" target="_blank" rel="noopener noreferrer">Open File 8732</a>.
-      </div>
-
-      <div class="publication">
-        Gilbert, H., <strong>Su, H.</strong>, Dettmer, J., &amp; Grasby, S. E. (2019).
-        <em>
-          A novel nodal seismic investigation into the Mt. Meager geothermal system. (Poster #T21F-0405)
-        </em>
-        American Geophysical Union (AGU) Fall Meeting 2019, December 9–13, 2019, San Francisco, USA.
-      </div>
-
-      <div class="publication">
-        <strong>Su, H.</strong> (2019).
-        <em>
-          Structure Imaging in the Area of Mt. Meager: Final Report and Reflection. (Undergraduate Research Report)
-        </em>
-        Program for Undergraduate Research Experience (PURE), University of Calgary, Alberta, Canada, pp. 1–7.
-      </div>
-    </section>
-
-    <!-- Awards -->
-    <section id="awards">
-      <h2>Honors &amp; Awards</h2>
-
-      <div class="award">
-        <span class="award-year">2024</span> —
-        Recipient of the <strong>Best PhD Student Poster Award</strong> (1st among 60 students, 500 EUR),
-        Institut de Radioprotection et de Sûreté Nucléaire (IRSN).
-      </div>
-
-      <div class="award">
-        <span class="award-year">2022–2023</span> —
-        Recipient of the <strong>LMU Study Scholarship</strong> (6,500 EUR),
-        funded by the Federal State of Bavaria.
-      </div>
-
-      <div class="award">
-        <span class="award-year">2020</span> —
-        Recipient of the <strong>IDEAS Fund</strong> (2,500 CAD),
-        Faculty of Science, University of Calgary.
-      </div>
-
-      <div class="award">
-        <span class="award-year">2019–2020</span> —
-        <strong>Dean's List</strong>, Department of Geoscience,
-        University of Calgary, GPA 3.94/4.00.
-      </div>
-
-      <div class="award">
-        <span class="award-year">2019</span> —
-        Recipient of the <strong>PURE Research Fund</strong> (6,000 CAD),
-        Office of the Provost, University of Calgary.
-      </div>
-    </section>
-
-    <!-- Teaching, Leadership & Outreach -->
-    <section id="leadership">
-      <h2>Teaching, Leadership &amp; Outreach</h2>
-
-      <ul>
-        <li>
-          <strong>2025–2026 — PhD Delegate:</strong>
-          Representing doctoral researchers at the ISTerre Lab, Université Grenoble Alpes, Grenoble.
-        </li>
-        <li>
-          <strong>2025 — Teaching:</strong>
-          Led field survey Electrical Resistivity Tomography (ERT) practicals for Geotechnical Engineering MSc students (INP Grenoble).
-        </li>
-        <li>
-          <strong>2018–2020 — Mentoring &amp; Outreach:</strong>
-          Science Mentorship Program mentor, Science Fair Speaker, and Orientation Leader at the University of Calgary.
-        </li>
-      </ul>
-    </section>
-
-    <!-- Training -->
-    <section id="training">
-      <h2>Certificates &amp; Training</h2>
-
-      <ul>
-        <li>
-          <strong>2025</strong> —
-          End-to-End LLM Bootcamp, Teratec CEA and NVIDIA Corporation,
-          Bruyères-le-Châtel, France.
-        </li>
-
-        <li>
-          <strong>2024</strong> —
-          Français Langue Étrangère – Niveau A2,
-          Centre Universitaire d'Études Françaises,
-          Université Grenoble Alpes, France.
-        </li>
-
-        <li>
-          <strong>2024</strong> —
-          Prise en main du calculateur Topaze,
-          TGCC CEA (Très Grand Centre de Calcul du CEA).
-        </li>
-
-        <li>
-          <strong>2021</strong> —
-          Certificate of Participation,
-          2nd PRACE Advanced Training on HPC for Computational Seismology,
-          HLRS, Stuttgart, Germany.
-        </li>
-
-        <li>
-          <strong>2020</strong> —
-          Certificate of Participation,
-          IRIS Seismology Skill Building Workshop,
-          IRIS &amp; Miami University, USA.
-        </li>
-
-        <li>
-          <strong>2017</strong> —
-          National Computer Rank Examination,
-          Level 4 Certificate (Highest),
-          Ministry of Education of China.
-        </li>
-      </ul>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-      <h2>Skills</h2>
-
-      <div class="skill-group">
-        <strong>Geophysical Modelling &amp; Inverse Methods</strong>
-        Physics-Based Dynamic Rupture (SeisSol) · Stochastic Kinematic Rupture ·
-        3D Unstructured Tetrahedral Meshing · Strong Ground Motion Simulation ·
-        GMM Benchmarking · Site Effects · Bayesian Inference Frameworks ·
-        1D Traveltime Tomography · PSD Analysis
-      </div>
-
-      <div class="skill-group">
-        <strong>Computing, HPC &amp; AI</strong>
-        Python · MATLAB · C · C++ · Bash / Linux Shell Scripting ·
-        HPC Supercomputing (TGCC CEA Topaze, HLRS Stuttgart) · AI / LLM Workflows
-      </div>
-
-      <div class="skill-group">
-        <strong>Field Operations</strong>
-        Portable Seismic Station Deployments · Distributed Acoustic Sensing (DAS) Fiber Deployment ·
-        Electrical Resistivity Tomography (ERT) Surveys
-      </div>
-
-      <div class="skill-group">
-        <strong>Languages</strong>
-        Chinese (Native) · English (C2) · German (B1) · French (A2)
-      </div>
-
-      <div class="skill-group">
-        <strong>Other</strong>
-        EU Driver's License
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-      <h2>Contact</h2>
-
-      <p>
-        I am always happy to connect with researchers, students, and colleagues
-        interested in earthquake science, computational seismology,
-        physics-based ground motion modelling, and HPC.
-      </p>
-
-      <p style="margin-top: 15px;">
-        <strong>Email:</strong>
-        <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a>
-        <br>
-
-        <strong>Academic Email:</strong>
-        <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">
-          hongyi.su@univ-grenoble-alpes.fr
-        </a>
-      </p>
-
-      <p style="margin-top: 15px;">
-        <strong>Office:</strong><br>
-        Bureau 352, Risk Team, ISTerre<br>
-        1381, rue de la Piscine<br>
-        38610 Gières, France
-      </p>
     </section>
 
   </main>
 
-  <!-- Footer -->
-  <footer>
-    © 2026 Hongyi Su · Personal Academic Website
+  <!-- Closing Contact Banner (Slide 8 Style) -->
+  <footer id="contact" class="closing">
+    <div class="closing-inner">
+      <div>
+        <h2>Get in Touch</h2>
+        <p>
+          I am always happy to connect with researchers, engineers, and colleagues interested in computational seismology, physics-based ground motion modelling, seismic hazard, and HPC.
+        </p>
+      </div>
+      <div class="closing-details">
+        <strong>Email:</strong> <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a> | <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">hongyi.su@univ-grenoble-alpes.fr</a><br>
+        <strong>Phone:</strong> +33 (0) 7 88 10 96 64<br>
+        <strong>Office:</strong> Bureau 352, Risk Team, ISTerre — 1381 rue de la Piscine, 38610 Gières, France
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 Hongyi Su</span>
+      <span>PhD Candidate in Geophysics • ISTerre, Université Grenoble Alpes &amp; ASNR</span>
+    </div>
   </footer>
 
 </body>
