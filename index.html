@@ -12,18 +12,18 @@
 
   <style>
     :root {
-      --navy: #13293d;
-      --navy-deep: #0f2537;
-      --teal: #1b7a78;
-      --teal-soft: #e6f4f4;
+      --navy: #162f52;
+      --navy-deep: #0f2544;
+      --teal: #1f7a8c;
+      --teal-soft: #e6f4f7;
       --terracotta: #c85a32;
       --terracotta-soft: #fdf0eb;
-      --bg: #f4f6f9;
+      --bg: #f4f7fa;
       --card: #ffffff;
       --text: #1e293b;
       --muted: #526071;
       --border: #e2e8f0;
-      --shadow: 0 8px 28px rgba(15, 37, 55, 0.06);
+      --shadow: 0 8px 28px rgba(15, 37, 68, 0.06);
       --radius: 14px;
     }
 
@@ -105,7 +105,7 @@
 
     /* Hero Banner (Slide 1 Style) */
     header.hero {
-      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 65%, #173a4f 100%);
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 65%, #1a3d66 100%);
       color: #ffffff;
       padding: 64px 24px 54px;
       position: relative;
@@ -120,7 +120,7 @@
       width: 440px;
       height: 440px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(27, 122, 120, 0.28) 0%, rgba(15, 37, 55, 0) 70%);
+      background: radial-gradient(circle, rgba(31, 122, 140, 0.28) 0%, rgba(15, 37, 68, 0) 70%);
       pointer-events: none;
     }
 
@@ -138,23 +138,24 @@
       margin-bottom: 38px;
     }
 
-    /* Circular Portrait with subtle white/teal ring & soft shadow */
-    .portrait-wrap {
-      flex-shrink: 0;
-      padding: 4px;
+    /* Circular Portrait Wrapper — crops out white side edge & shifts portrait downward */
+    .profile-photo-wrapper {
+      width: 210px;
+      height: 210px;
       border-radius: 50%;
-      background: linear-gradient(135deg, rgba(255, 255, 255, 0.85), rgba(27, 122, 120, 0.9));
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+      background-color: var(--navy-deep);
     }
 
     .profile-photo {
       display: block;
-      width: 156px;
-      height: 156px;
-      border-radius: 50%;
+      width: 100%;
+      height: 100%;
       object-fit: cover;
-      border: 3px solid var(--navy-deep);
-      background-color: var(--navy);
+      transform: scale(1.15) translate(-3px, 10px);
     }
 
     .hero h1 {
@@ -282,6 +283,14 @@
       font-size: 15.5px;
       color: var(--muted);
       margin-top: 6px;
+    }
+
+    .intro-lead {
+      font-size: 15.5px;
+      color: var(--text);
+      margin-bottom: 24px;
+      max-width: 960px;
+      line-height: 1.7;
     }
 
     /* 3-Column Grid */
@@ -782,8 +791,8 @@
       <div class="nav-brand">Hongyi Su</div>
       <ul class="nav-links">
         <li><a href="#profile">Profile</a></li>
-        <li><a href="#phd-research">PhD Research</a></li>
-        <li><a href="#msc-research">MSc Research</a></li>
+        <li><a href="#phd">PhD Research</a></li>
+        <li><a href="#msc">MSc Research</a></li>
         <li><a href="#fieldwork">Fieldwork</a></li>
         <li><a href="#capabilities">Capabilities</a></li>
         <li><a href="#track-record">Track Record</a></li>
@@ -796,18 +805,18 @@
   <header class="hero">
     <div class="container">
       <div class="hero-top">
-        <div class="portrait-wrap">
+        <div class="profile-photo-wrapper">
           <img
             src="profile.jpg"
             alt="Hongyi Su"
             class="profile-photo"
-            onerror="this.onerror=null; this.src='https://placehold.co/320x320/13293d/ffffff?text=HS';"
+            onerror="this.onerror=null; this.src='https://placehold.co/320x320/162f52/ffffff?text=HS';"
           >
         </div>
         <div>
           <h1>Hongyi Su</h1>
-          <div class="hero-subtitle">PhD Candidate in Geophysics | Computational Seismology</div>
-          <div class="hero-affil">Université Grenoble Alpes (ISTerre) · ASNR, France</div>
+          <div class="hero-subtitle">PhD Candidate in Geophysics | Computational Seismology (M.Sc., B.Sc., B.Eng.)</div>
+          <div class="hero-affil">Université Grenoble Alpes (ISTerre – Risk Team) &amp; ASNR (BERSSIN), France</div>
           <div class="hero-contacts">
             <span><a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a></span>
             <span>|</span>
@@ -815,7 +824,7 @@
             <span>|</span>
             <span>+33 (0) 7 88 10 96 64</span>
             <span>|</span>
-            <span>Gières / Grenoble, France</span>
+            <span>Gières / Grenoble &amp; Fontenay-aux-Roses, France</span>
           </div>
         </div>
       </div>
@@ -823,15 +832,15 @@
       <div class="hero-pillars">
         <div class="hero-pillar accent-sky">
           <div class="hero-pillar-label">Focus</div>
-          <div class="hero-pillar-text">Seismic Source &amp; Near-Fault Ground Motion</div>
+          <div class="hero-pillar-text">Seismic Source Mechanics &amp; Near-Fault Ground Motion</div>
         </div>
         <div class="hero-pillar">
           <div class="hero-pillar-label">Methods</div>
-          <div class="hero-pillar-text">Physics-Based Dynamic Rupture &amp; Stochastic Kinematic Rupture Modelling, Bayesian Inference</div>
+          <div class="hero-pillar-text">Physics-Based Dynamic Rupture, Stochastic Kinematic Rupture &amp; Bayesian Inference</div>
         </div>
         <div class="hero-pillar accent-terracotta">
-          <div class="hero-pillar-label">Base</div>
-          <div class="hero-pillar-text">ISTerre Lab, Grenoble &amp; ASNR, France</div>
+          <div class="hero-pillar-label">Base &amp; Affiliations</div>
+          <div class="hero-pillar-text">ISTerre Lab (Risk Team, Université Grenoble Alpes) &amp; BERSSIN — Bureau d'évaluation des risques sismiques pour la sûreté des installations (ASNR, France)</div>
         </div>
       </div>
     </div>
@@ -845,6 +854,15 @@
         <div class="section-kicker">Profile &amp; Background</div>
         <h2 class="section-title">An International Path in Computational &amp; Observational Seismology</h2>
       </div>
+
+      <p class="intro-lead">
+        I am a PhD candidate in Geophysics jointly affiliated with the
+        <a href="https://www.isterre.fr/" target="_blank" rel="noopener noreferrer">ISTerre laboratory</a>
+        (Risk Team) at Université Grenoble Alpes and
+        <a href="https://recherche-expertise.asnr.fr/recherche/bureau-devaluation-risques-sismiques-pour-surete-installations-berssin" target="_blank" rel="noopener noreferrer">BERSSIN</a>
+        (<em>Bureau d'évaluation des risques sismiques pour la sûreté des installations</em>), a research and technical expertise unit within France's
+        <a href="https://recherche-expertise.asnr.fr/" target="_blank" rel="noopener noreferrer">Autorité de Sûreté Nucléaire et de Radioprotection (ASNR)</a>.
+      </p>
 
       <div class="grid-3">
         <div class="sub-card">
@@ -903,7 +921,7 @@
             <div class="timeline-card">
               <div class="timeline-meta terracotta">2023–2027 · France</div>
               <h4>Université Grenoble Alpes</h4>
-              <p>PhD, Geophysics (ISTerre / ASNR)<br>Near-Fault Ground Motion</p>
+              <p>PhD, Geophysics (ISTerre / ASNR–BERSSIN)<br>Near-Fault Ground Motion</p>
             </div>
           </div>
         </div>
@@ -911,7 +929,52 @@
     </section>
 
     <!-- Section 2: Current Research | PhD (2023–2027) (Slide 3 Style) -->
-    <section id="phd-research" class="slide-section">
+    <section id="phd" class="slide-section">
+      <div class="section-header">
+        <div class="section-kicker terracotta">Current Research | PhD (2023–2027)</div>
+        <h2 class="section-title">Near-Fault Ground Motion Modelling — 2019 Mw 4.9 Le Teil Earthquake</h2>
+        <p class="section-subtitle">Context, Methodology &amp; Contributions</p>
+      </div>
+
+      <div class="research-split">
+        <ul class="bullet-list terracotta">
+          <li>
+            <strong>Challenge:</strong> Near-fault ground motion (NFGM) is critical for seismic risk and nuclear safety, yet near-source seismic recordings are frequently absent—especially for shallow, moderate-magnitude events.
+          </li>
+          <li>
+            <strong>Physics-Based Simulations:</strong> Built kinematically constrained dynamic rupture models and stochastic rupture scenarios for the extremely shallow 2019 Mw 4.9 Le Teil earthquake (southeastern France).
+          </li>
+          <li>
+            <strong>Bayesian Reconstruction:</strong> Developed a Bayesian framework integrating numerical simulations with non-instrumental in-situ observations (such as graveslab displacements 100 m from the fault) to reconstruct near-fault ground motion levels.
+          </li>
+          <li>
+            <strong>Model Benchmarking:</strong> Evaluated simulated NFGM variability against empirical Ground-Motion Models (GMMs), InSAR vertical displacements, and regional wave propagation / site effects.
+          </li>
+        </ul>
+
+        <div class="side-stack">
+          <div class="side-box">
+            <div class="side-box-title">Institutional Partners &amp; Teams</div>
+            <ul>
+              <li>ISTerre Lab – Risk Team (Université Grenoble Alpes)</li>
+              <li>BERSSIN (Bureau d'évaluation des risques sismiques pour la sûreté des installations), research &amp; technical expertise unit within ASNR</li>
+              <li>Supervisors: Dr. Mathieu Causse (ISTerre), Dr. Cécile Cornou (ISTerre), Dr. Sébastien Hok (ASNR/BERSSIN), Dr. Céline Gélis (ASNR/BERSSIN)</li>
+            </ul>
+          </div>
+          <div class="side-box terracotta">
+            <div class="side-box-title">Key Outputs</div>
+            <ul>
+              <li>Best PhD Student Poster Award, IRSN 2024 (1st / 60 students, 500 EUR)</li>
+              <li>Presented at AGU 2025, ESC 2026, ESG7 2026 &amp; NMEM 2024</li>
+              <li>Published extended abstracts (Geo-INQUIRE Sicily 2025, ESG7 2026)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Master's Thesis | LMU Munich (2020–2023) (Slide 4 Style) -->
+    <section id="msc" class="slide-section">
       <div class="section-header">
         <div class="section-kicker terracotta">Current Research | PhD (2023–2027)</div>
         <h2 class="section-title">Near-Fault Ground Motion Modelling — 2019 Mw 4.9 Le Teil Earthquake</h2>
@@ -1077,7 +1140,7 @@
             <li><strong>Field Operations:</strong> Portable seismic stations, 3 km DAS fiber deployment, ERT field surveys.</li>
             <li><strong>Languages:</strong> Chinese (Native), English (C2), German (B1), French (A2).</li>
             <li><strong>Mobility:</strong> EU Driver's License; adaptable across international teams.</li>
-            <li><strong>Collaboration:</strong> Academic–regulator bridge (UGA / ISTerre &amp; ASNR).</li>
+            <li><strong>Collaboration:</strong> Academic–regulator bridge (UGA / ISTerre &amp; ASNR / BERSSIN).</li>
           </ul>
         </div>
       </div>
@@ -1129,6 +1192,12 @@
             <div class="pub-item">
               <span class="pub-badge">AGU (2019, San Francisco)</span>
               <span class="pub-title">A novel nodal seismic investigation into the Mt. Meager geothermal system</span> (Abstract T21F-0405).
+            </div>
+
+            <div class="pub-item" style="font-size: 13px;">
+              <span class="pub-badge">Project Report (2020)</span>
+              Co-author, <em>The Garibaldi Volcanic Belt geothermal energy project – Mount Meager 2019 field program</em>, Geological Survey of Canada,
+              <a href="https://doi.org/10.4095/326565" target="_blank" rel="noopener noreferrer">Open File 8732</a>.
             </div>
           </div>
         </div>
@@ -1188,12 +1257,13 @@
       <div class="closing-details">
         <strong>Email:</strong> <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a> | <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">hongyi.su@univ-grenoble-alpes.fr</a><br>
         <strong>Phone:</strong> +33 (0) 7 88 10 96 64<br>
-        <strong>Office:</strong> Bureau 352, Risk Team, ISTerre — 1381 rue de la Piscine, 38610 Gières, France
+        <strong>Office:</strong> ISTerre, Bureau 352, Risk Team — 1381 rue de la Piscine, 38610 Gières, France<br>
+        <strong>Unit:</strong> BERSSIN, Autorité de Sûreté Nucléaire et de Radioprotection (ASNR), Fontenay-aux-Roses, France
       </div>
     </div>
     <div class="copyright">
       <span>© 2026 Hongyi Su</span>
-      <span>PhD Candidate in Geophysics · ISTerre, Université Grenoble Alpes &amp; ASNR</span>
+      <span>PhD Candidate in Geophysics · ISTerre (UGA) &amp; BERSSIN (ASNR)</span>
     </div>
   </footer>
 
