@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Hongyi Su | Geophysics Researcher </title>
+  <title>Hongyi Su | Geophysics Researcher</title>
 
-  <meta name="description" content="Personal academic website of Hongyi Su, PhD candidate in Geophysics at Université Grenoble Alpes. Research interests include earthquake source mechanics, ground motion modelling, and numerical simulation.">
+  <meta name="description" content="Personal academic website of Hongyi Su, PhD candidate in Geophysics at Université Grenoble Alpes (ISTerre) and ASNR. Research interests include earthquake source mechanics, physics-based ground motion modelling, Bayesian inference, and HPC.">
 
   <style>
     * {
@@ -63,7 +62,7 @@
 
     .nav-links {
       display: flex;
-      gap: 20px;
+      gap: 18px;
       list-style: none;
     }
 
@@ -156,6 +155,10 @@
       color: #333;
     }
 
+    section p + p {
+      margin-top: 14px;
+    }
+
     /* Timeline */
     .timeline-item {
       margin-bottom: 30px;
@@ -198,6 +201,10 @@
       border-radius: 5px;
     }
 
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
     .project h3 {
       color: #1d5fa7;
     }
@@ -229,6 +236,8 @@
 
     .publication:last-child {
       border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
     }
 
     .publication strong {
@@ -257,6 +266,10 @@
     /* Skills */
     .skill-group {
       margin-bottom: 20px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
     }
 
     .skill-group strong {
@@ -299,526 +312,494 @@
       }
     }
   </style>
-
 </head>
 
 <body>
 
   <!-- Navigation -->
-
   <nav>
     <div class="nav-container">
+      <div class="nav-name">Hongyi Su</div>
 
-
-  <div class="nav-name">Hongyi Su</div>
-
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#publications">Publications</a></li>
-    <li><a href="#awards">Awards</a></li>
-    <li><a href="#training">Training</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-
-</div>
-
-
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
   </nav>
 
   <!-- Hero Section -->
-
   <header>
     <div class="hero">
+      <img src="profile.jpg" alt="Hongyi Su" class="profile-photo">
 
+      <h1>Hongyi Su</h1>
 
-  <img src="profile.jpg" alt="Hongyi Su" class="profile-photo">
+      <h2>PhD Candidate in Geophysics | Computational Seismology (M.Sc., B.Sc., B.Eng.)</h2>
 
-  <h1>Hongyi Su</h1>
+      <div class="research-keywords">
+        Seismic Source Mechanics · Near-Fault Ground Motion · Physics-Based &amp; Stochastic Rupture Modelling · Bayesian Inference
+      </div>
 
-  <h2>PhD Candidate in Geophysics, M.Sc., B.Sc., B.Eng. </h2>
+      <p>
+        Welcome to my personal academic website. I am a PhD candidate in Geophysics
+        at Université Grenoble Alpes (ISTerre) and ASNR, working on physics-based
+        near-fault ground motion prediction, probabilistic seismic hazard, site effects,
+        and regional-scale wave propagation.
+      </p>
 
-  <div class="research-keywords">
-    Earthquake Source Mechanics · Ground Motion Modelling · Numerical Simulation
-  </div>
+      <div class="contact-info">
+        📍 ISTerre, Bureau 352, Risk Team<br>
+        1381, rue de la Piscine, 38610 Gières, France<br>
 
-  <p>
-    Welcome to my personal academic website. I am a PhD candidate in Geophysics
-    at Université Grenoble Alpes, working on near-fault ground motion prediction,
-    site effects, and wave propagation at regional scale.
-  </p>
+        📧 <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a> |
+        <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">hongyi.su@univ-grenoble-alpes.fr</a><br>
 
-  <div class="contact-info">
-    📍 ISTerre, Bureau 352, Risk Team<br>
-    1381, rue de la Piscine, 38610 Gières, France<br>
-
-    📧 <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a> |
-    <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">
-      hongyi.su@univ-grenoble-alpes.fr
-    </a><br>
-
-    📞 +33 (0) 7 88 10 96 64
-  </div>
-
-</div>
-
-
+        📞 +33 (0) 7 88 10 96 64
+      </div>
+    </div>
   </header>
 
   <main>
 
-
-<!-- About -->
-<section id="about">
-
-  <h2>About Me</h2>
-
-  <p>
-  Hello! My name is Hongyi Su. I am a PhD candidate at the
-  <a href="https://recherche-expertise.asnr.fr/" target="_blank" rel="noopener noreferrer">
-    Autorité de sûreté nucléaire et de radioprotection (ASNR)
-  </a>
-  in Fontenay-aux-Roses, France, within the
-  <a href="https://recherche-expertise.asnr.fr/recherche/bureau-devaluation-risques-sismiques-pour-surete-installations-berssin" target="_blank" rel="noopener noreferrer">
-    Bureau d’évaluation des risques sismiques pour la sûreté des installations (BERSSIN)
-  </a>,
-  in collaboration with the
-  <a href="https://www.isterre.fr/" target="_blank" rel="noopener noreferrer">
-    ISTerre laboratory
-  </a>
-  at Université Grenoble Alpes.
-</p>
-
-<p>
-  My research focuses on understanding earthquake source processes and improving
-  the prediction and simulation of strong ground motion. My current doctoral
-  research investigates near-fault ground motion for 2019 Mw 4.9 Le Teil France earthquake. I use physics-based dynamic rupture, as well as 
-  stochastic kinematic rupture simulations to represent the earthquake source process, and combine with a local velocity model, I generate thousands of 
-  synthetic seismograms. And I use these synthetics as input to simulate in-situ observations, for example, graveslab displacement in a graveyard 100 meters away from the fault.
-</p>
-
-<p>
-  My broader research interests include earthquake source mechanics, dynamic
-  rupture modelling, computational seismology, high-performance computing,
-  seismic data analysis, and physics-based ground motion modelling.
-</p>
-
-</section>
-
-
-<!-- Education -->
-<section id="education">
-
-  <h2>Education</h2>
-
-  <div class="timeline-item">
-
-    <div class="timeline-date">October 2023 – October 2026</div>
-
-    <div class="timeline-title">
-      Doctor of Philosophy in Geophysics — Ongoing
-    </div>
-
-    <div class="timeline-place">
-      Université Grenoble Alpes, Grenoble, France
-    </div>
-
-    <div class="thesis">
-      <strong>Thesis:</strong>
-      Near-fault ground motion prediction, site effects and wave propagation
-      at regional scale for a shallow earthquake in southeastern France.
-      <br><br>
-
-      <strong>Director:</strong> Dr. Mathieu Causse (ISTerre)
-      <br>
-
-      <strong>Co-supervisors:</strong>
-      Dr. Cécile Cornou (ISTerre),
-      Dr. Sébastien Hok (ASNR),
-      Dr. Céline Gélis (ASNR)
-    </div>
-
-  </div>
-
-
-  <div class="timeline-item">
-
-    <div class="timeline-date">November 2020 – February 2023</div>
-
-    <div class="timeline-title">
-      Master of Science in Geophysics
-    </div>
-
-    <div class="timeline-place">
-      Ludwig-Maximilians-Universität München and Technische Universität München,
-      Munich, Germany
-    </div>
-
-    <div class="thesis">
-      <strong>Joint International Master's Program</strong>
-      between the two German universities.
-      <br><br>
-
-      <strong>Master's Thesis:</strong>
-      Dynamic Rupture Modeling of the 2017 Mw 6.5 Botswana Intraplate
-      Earthquake using SeisSol.
-      <br><br>
-
-      <strong>Supervisors:</strong>
-      Prof. Dr. Alice-Agnes Gabriel and Prof. Dr. Max Moorkamp
-    </div>
-
-  </div>
-
-
-  <div class="timeline-item">
-
-    <div class="timeline-date">September 2017 – June 2020</div>
-
-    <div class="timeline-title">
-      Bachelor of Science in Geophysics, Minor in Mathematics
-    </div>
-
-    <div class="timeline-place">
-      University of Calgary, Calgary, Canada
-    </div>
-
-    <div class="thesis">
-      <strong>Bachelor's Thesis:</strong>
-      PSD Analysis for Seismic Data in Mount Meager Area.
-      <br><br>
-
-      <strong>Supervisor:</strong>
-      Prof. Dr. Hersh Gilbert
-    </div>
-
-  </div>
-
-
-  <div class="timeline-item">
-
-    <div class="timeline-date">June 2015 – June 2017</div>
-
-    <div class="timeline-title">
-      Bachelor of Engineering in Exploration Technology and Engineering
-    </div>
-
-    <div class="timeline-place">
-      Southwest Petroleum University, Chengdu, China
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- Research -->
-<section id="research">
-
-  <h2>Research Projects</h2>
-
-  <div class="project">
-
-    <h3>Near-Fault Ground Motion Simulation for the 2019 Mw 4.9 Le Teil, France Earthquake</h3>
-
-    <p>
-        My current PhD thesis focuses on near-fault ground motion simulation.
-        The thesis investigates the effects of earthquake source processes and
-        local site conditions through dynamic rupture and stochastic kinematic
-        modelling, with model validation using ground-motion models (GMMs), InSAR
-        vertical displacement measurements, and in-situ observations.
-    </p>
-
-    <div class="tags">
-      <span class="tag">Near-Fault Ground Motion</span>
-      <span class="tag">Site Effects</span>
-      <span class="tag">Wave Propagation</span>
-      <span class="tag">Ground Motion Prediction</span>
-      <span class="tag">Bayesian Methods</span>
-    </div>
-
-  </div>
-
-  <div class="project">
-
-    <h3>Dynamic Rupture Modelling of the 2017 Botswana Earthquake</h3>
-
-    <p>
-      During my Master's research, I investigated the 2017 Mw 6.5 Botswana
-      intraplate earthquake using physics-based dynamic rupture simulations
-      with the SeisSol software. The project explored earthquake source
-      processes and their influence on simulated ground motion.
-    </p>
-
-    <div class="tags">
-      <span class="tag">Dynamic Rupture</span>
-      <span class="tag">SeisSol</span>
-      <span class="tag">Physics-Based Simulation</span>
-      <span class="tag">Intraplate Earthquake</span>
-      <span class="tag">Computational Seismology</span>
-    </div>
-
-  </div>
-
-
-  <div class="project">
-
-    <h3>Seismic Investigation of the Mount Meager Geothermal System</h3>
-
-    <p>
-      As a PURE undergraduate researcher at the University of Calgary,
-      I participated in a seismic investigation of the Mount Meager
-      geothermal system in British Columbia, Canada. The project involved
-      seismic data analysis and structure imaging to investigate the
-      subsurface characteristics of the geothermal area.
-    </p>
-
-    <div class="tags">
-      <span class="tag">Seismic Data Analysis</span>
-      <span class="tag">Geothermal Exploration</span>
-      <span class="tag">Structure Imaging</span>
-      <span class="tag">Mount Meager</span>
-    </div>
-
-  </div>
-
-
-<!-- Publications -->
-<section id="publications">
-
-  <h2>Publications & Conference Contributions</h2>
-
-  <div class="publication">
-    <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., Cornou, C. (2026).
-    <em>
-      A Bayesian Framework for Near-Fault Ground Motion Reconstruction
-      from In-Situ Observation: Case Study of the 2019 Le Teil Earthquake. (Poster) 
-    </em>
-    7th IASPEI / IAEE International Symposium on the Effects of Surface Geology on Seismic Motion (ESG7), October 19–21, Grenoble, France.
-  </div>
-
-  <div class="publication">
-    <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., Cornou, C. (2026).
-    <em>
-      Near-Fault Ground Motion Variability for Low-to-Moderate Magnitude, Shallow Earthquakes Based on Physics- Based
-      Simulations: Case Study of the 2019 Mw 4.9 Le Teil, France Earthquake. (Oral #1247) 
-    </em>
-    40th General Assembly of the European Seismological Commission, September 9–21, Istanbul, Turkey
-  </div>
-
-  <div class="publication">
-    <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., Cornou, C. (2024).
-    <em>
-      Near-fault ground motion prediction, site effects and wave propagation
-      at regional scale for a shallow earthquake in southeastern France. (Poster)
-    </em>
-    Numerical Modeling of Earthquake Motions: Waves and Ruptures (NMEM) 2024 Workshop, June 23–27, Smolenice Castle, Bratislava, Slovakia.
-  </div>
-
-  <div class="publication">
-    <strong>Su, H.</strong>, Gabriel, A.A., Moorkamp, M. (2023).
-    <em>
-      Physics-Based Ground Motion Simulation for the 2017 Mw 6.5 Botswana
-      Intraplate Earthquake. (Poster)
-    </em>
-    Seismological Society of America (SSA) 2023 Future Directions: Physics-Based Ground Motion Modelling,
-    October 10–13, Vancouver, Canada.
-  </div>
-
-  <div class="publication">
-    <strong>Su, H.</strong>, Gilbert, H., Dettmer, J., Grasby, S.E. (2019).
-    <em>
-      A novel nodal seismic investigation into the Mt. Meager geothermal system. (Poster #T21F-0405)
-    </em>
-    American Geophysical Union (AGU) Fall Meeting 2019, December 9 - 13, San Francisco, USA
-  </div>
-
-  <div class="publication">
-    <strong>Su, H.</strong> (2019).
-    <em>
-      Structure Imaging in the Area of Mt. Meager. (Undergraduate Research Report)
-    </em>
-    Final Report and Reflection, Program for Undergraduate Research Experience
-    (PURE), University of Calgary, Alberta, Canada, pp. 1–7.
-  </div>
-
-  <div class="publication">
-    Grasby, S.E., Ansari, S.M., Bryant, R., Calahorrano-Di Patre, A.,
-    Chen, Z., Craven, J.A., Dettmer, J., Gilbert, H., Hanneson, C.,
-    Harris, M., Hormozzade, F., Liu, J., Montezadian, D., Muhammad, M.,
-    Russell, J.K., Salvage, R.O., Savard, G., <strong>Su, H.</strong>,
-    Tschirhart, V., Unsworth, M.J., Vigouroux-Caillibot, N.,
-    Williams-Jones, G., Williamson, A.R. (2020).
-    <em>
-      The Garibaldi Volcanic Belt geothermal energy project –
-      Mount Meager 2019 field program. (Project Report)
-    </em>
-    Geological Survey of Canada,
-    <a href="https://doi.org/10.4095/326565" target="_blank" rel="noopener noreferrer">Open File 8732</a>.
-  </div>
-
-</section>
-
-
-<!-- Awards -->
-<section id="awards">
-
-  <h2>Honors & Awards</h2>
-
-  <div class="award">
-    <span class="award-year">2024</span> —
-    Recipient of the <strong>Best PhD Student Poster Award</strong>,
-    Institut de Radioprotection et de Sûreté Nucléaire (IRSN).
-  </div>
-
-  <div class="award">
-    <span class="award-year">2022–2023</span> —
-    Recipient of the <strong>LMU Study Scholarship</strong>,
-    funded by the Federal State of Bavaria.
-  </div>
-
-  <div class="award">
-    <span class="award-year">2020</span> —
-    Recipient of the <strong>IDEAS Fund</strong>,
-    Faculty of Science, University of Calgary.
-  </div>
-
-  <div class="award">
-    <span class="award-year">2019–2020</span> —
-    <strong>Dean's List</strong>, Department of Geoscience,
-    University of Calgary, GPA 3.94/4.00.
-  </div>
-
-  <div class="award">
-    <span class="award-year">2019</span> —
-    Recipient of the <strong>PURE Research Fund</strong>,
-    Office of the Provost, University of Calgary.
-  </div>
-
-</section>
-
-
-<!-- Training -->
-<section id="training">
-
-  <h2>Certificates & Training</h2>
-
-  <ul>
-
-    <li>
-      <strong>2025</strong> —
-      End-to-End LLM Bootcamp, Teratec CEA and NVIDIA Corporation,
-      Bruyères-le-Châtel, France.
-    </li>
-
-    <li>
-      <strong>2024</strong> —
-      Français Langue Étrangère – Niveau A2,
-      Centre Universitaire d'Études Françaises,
-      Université Grenoble Alpes, France.
-    </li>
-
-    <li>
-      <strong>2024</strong> —
-      Prise en main du calculateur Topaze,
-      TGCC CEA (Très Grand Centre de Calcul du CEA).
-    </li>
-
-    <li>
-      <strong>2021</strong> —
-      Certificate of Participation,
-      2nd PRACE Advanced Training on HPC for Computational Seismology,
-      HLRS, Germany.
-    </li>
-
-    <li>
-      <strong>2020</strong> —
-      Certificate of Participation,
-      IRIS Seismology Skill Building Workshop,
-      IRIS & Miami University, USA.
-    </li>
-
-    <li>
-      <strong>2017</strong> —
-      National Computer Rank Examination,
-      Level 4 Certificate (Highest),
-      Ministry of Education of China.
-    </li>
-
-  </ul>
-
-</section>
-
-
-<!-- Skills -->
-<section id="skills">
-
-  <h2>Skills</h2>
-
-  <div class="skill-group">
-    <strong>Programming & Computing</strong>
-    C · C++ · Python · MATLAB · Bash
-  </div>
-
-  <div class="skill-group">
-    <strong>Research Areas</strong>
-    Earthquake Source Mechanics · Ground Motion Modelling ·
-    Numerical Simulation · Computational Seismology ·
-    Seismic Data Analysis · High-Performance Computing
-  </div>
-
-  <div class="skill-group">
-    <strong>Languages</strong>
-    Chinese (Native) · English (C2) · German (B1–B2) ·
-    French (A2–B1)
-  </div>
-
-  <div class="skill-group">
-    <strong>Other</strong>
-    EU Driver's License
-  </div>
-
-</section>
-
-
-<!-- Contact -->
-<section id="contact">
-
-  <h2>Contact</h2>
-
-  <p>
-    I am always happy to connect with researchers, students, and colleagues
-    interested in earthquake science, computational seismology, and
-    physics-based ground motion modelling.
-  </p>
-
-  <p style="margin-top: 15px;">
-    <strong>Email:</strong>
-    <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a>
-    <br>
-
-    <strong>Academic Email:</strong>
-    <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">
-      hongyi.su@univ-grenoble-alpes.fr
-    </a>
-  </p>
-
-  <p style="margin-top: 15px;">
-    <strong>Office:</strong><br>
-    Bureau 352, Risk Team, ISTerre<br>
-    1381, rue de la Piscine<br>
-    38610 Gières, France
-  </p>
-
-</section>
-
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        Hello! My name is Hongyi Su. I am a PhD candidate at the
+        <a href="https://recherche-expertise.asnr.fr/" target="_blank" rel="noopener noreferrer">
+          Autorité de sûreté nucléaire et de radioprotection (ASNR)
+        </a>
+        in Fontenay-aux-Roses, France, within the
+        <a href="https://recherche-expertise.asnr.fr/recherche/bureau-devaluation-risques-sismiques-pour-surete-installations-berssin" target="_blank" rel="noopener noreferrer">
+          Bureau d’évaluation des risques sismiques pour la sûreté des installations (BERSSIN)
+        </a>,
+        in collaboration with the
+        <a href="https://www.isterre.fr/" target="_blank" rel="noopener noreferrer">
+          ISTerre laboratory
+        </a>
+        at Université Grenoble Alpes.
+      </p>
+
+      <p>
+        My academic path spans four countries—China, Canada, Germany, and France—combining
+        computational and observational seismology. My doctoral research focuses on
+        near-fault ground motion (NFGM) for the extremely shallow 2019 Mw 4.9 Le Teil,
+        France earthquake. Using physics-based dynamic rupture and stochastic kinematic
+        rupture simulations coupled with local velocity models, I generate thousands of
+        synthetic seismograms and integrate them within a Bayesian framework alongside
+        non-instrumental in-situ observations (such as graveslab displacements 100 meters
+        from the fault) to reconstruct near-fault shaking levels.
+      </p>
+
+      <p>
+        Across my work, I bridge field-to-HPC workflows—from rapid-response volcano
+        seismic/DAS deployments and ERT surveys to 3D dynamic rupture simulations on
+        complex fault geometries, probabilistic seismic hazard benchmarking, high-performance
+        computing (HPC), and modern AI/LLM workflows.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="timeline-item">
+        <div class="timeline-date">October 2023 – 2027</div>
+        <div class="timeline-title">Doctor of Philosophy in Geophysics — Ongoing</div>
+        <div class="timeline-place">Université Grenoble Alpes (ISTerre) &amp; ASNR, Grenoble, France</div>
+        <div class="thesis">
+          <strong>Thesis:</strong>
+          Near-fault ground motion prediction, site effects and wave propagation
+          at regional scale for a shallow earthquake in southeastern France.
+          <br><br>
+          <strong>Director:</strong> Dr. Mathieu Causse (ISTerre)<br>
+          <strong>Co-supervisors:</strong>
+          Dr. Cécile Cornou (ISTerre),
+          Dr. Sébastien Hok (ASNR),
+          Dr. Céline Gélis (ASNR)
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">November 2020 – February 2023</div>
+        <div class="timeline-title">Master of Science in Geophysics</div>
+        <div class="timeline-place">
+          Ludwig-Maximilians-Universität München (LMU) and Technische Universität München (TUM),
+          Munich, Germany
+        </div>
+        <div class="thesis">
+          <strong>Joint International Master's Program</strong> between the two German universities.
+          <br><br>
+          <strong>Master's Thesis:</strong>
+          Dynamic Rupture Modeling of the 2017 Mw 6.5 Botswana Intraplate
+          Earthquake using SeisSol.
+          <br><br>
+          <strong>Supervisors:</strong>
+          Prof. Dr. Alice-Agnes Gabriel and Prof. Dr. Max Moorkamp
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">September 2017 – June 2020</div>
+        <div class="timeline-title">Bachelor of Science in Geophysics, Minor in Mathematics</div>
+        <div class="timeline-place">University of Calgary, Calgary, Canada (Dean's List, GPA 3.94/4.00)</div>
+        <div class="thesis">
+          <strong>Bachelor's Thesis:</strong>
+          PSD Analysis for Seismic Data in Mount Meager Area.
+          <br><br>
+          <strong>Supervisor:</strong>
+          Prof. Dr. Hersh Gilbert
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-date">June 2015 – June 2017</div>
+        <div class="timeline-title">Bachelor of Engineering in Exploration Technology and Engineering</div>
+        <div class="timeline-place">Southwest Petroleum University, Chengdu, China</div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research">
+      <h2>Research Projects</h2>
+
+      <div class="project">
+        <h3>Near-Fault Ground Motion Modelling for the 2019 Mw 4.9 Le Teil, France Earthquake (PhD, 2023–2027)</h3>
+        <p>
+          Near-fault ground motion (NFGM) is critical for seismic risk assessment and nuclear
+          safety, yet near-source recordings are frequently absent—especially for shallow,
+          moderate-magnitude events. I build kinematically constrained dynamic rupture models
+          and stochastic kinematic rupture scenarios for the extremely shallow 2019 Mw 4.9
+          Le Teil earthquake, and have developed a Bayesian inference framework integrating
+          numerical simulations with non-instrumental in-situ observations and InSAR vertical
+          displacements. Simulated NFGM variability is benchmarked against empirical
+          Ground-Motion Models (GMMs) alongside regional wave propagation and site effects.
+        </p>
+        <div class="tags">
+          <span class="tag">Near-Fault Ground Motion</span>
+          <span class="tag">Dynamic &amp; Stochastic Rupture</span>
+          <span class="tag">Bayesian Inference</span>
+          <span class="tag">GMM Benchmarking</span>
+          <span class="tag">Site Effects</span>
+          <span class="tag">Wave Propagation</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Dynamic Rupture Modelling of the 2017 Mw 6.5 Botswana Earthquake (M.Sc., 2020–2023)</h3>
+        <p>
+          Investigated the rare, deep 2017 Mw 6.5 Botswana intraplate earthquake—an event
+          with uncertain fault geometry and rupture dynamics in a stable continental interior.
+          I constructed 3D unstructured tetrahedral fault meshes to test fault-plane hypotheses
+          derived from Moment Tensor (MT) inversion, cross-validated against relocated
+          aftershock distributions. Using SeisSol on HPC infrastructure, I ran high-resolution
+          3D dynamic rupture and regional wave propagation simulations, comparing synthetic
+          regional-scale ground motions directly against observed low-frequency seismic
+          waveforms to constrain source parameters.
+        </p>
+        <div class="tags">
+          <span class="tag">Dynamic Rupture</span>
+          <span class="tag">SeisSol</span>
+          <span class="tag">3D Tetrahedral Meshing</span>
+          <span class="tag">Intraplate Earthquake</span>
+          <span class="tag">HPC</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Seismic Traveltime Tomography &amp; DAS Deployment at Mount Meager (B.Sc., 2017–2020)</h3>
+        <p>
+          Collaborated with Prof. Hersh Gilbert and Prof. Jan Dettmer on a rapid-response
+          field investigation into the dormant Mount Meager volcanic complex and geothermal
+          reservoir in British Columbia, Canada. Field acquisition included deploying ~60
+          portable seismic stations and a 3 km Distributed Acoustic Sensing (DAS) fiber cable.
+          I manually picked ~7,200 P-wave arrivals from passive seismic waveforms, inverted a
+          background 1D P-wave velocity model to image the geothermal reservoir, and conducted
+          Power Spectral Density (PSD) noise and signal analysis across the monitoring network.
+        </p>
+        <div class="tags">
+          <span class="tag">Traveltime Tomography</span>
+          <span class="tag">DAS Deployment</span>
+          <span class="tag">PSD Analysis</span>
+          <span class="tag">Geothermal Exploration</span>
+          <span class="tag">Mount Meager</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section id="publications">
+      <h2>Publications &amp; Conference Contributions</h2>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2026).
+        <em>
+          A Bayesian Framework for Near-Fault Ground Motion Reconstruction
+          from In-Situ Observations: Case Study of the 2019 Le Teil Earthquake. (Poster / Extended Abstract)
+        </em>
+        7th IASPEI / IAEE International Symposium on the Effects of Surface Geology on Seismic Motion (ESG7),
+        October 19–21, 2026, Grenoble, France.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2026).
+        <em>
+          Near-Fault Ground Motion Variability for Low-to-Moderate-Magnitude, Shallow Earthquakes Based on
+          Physics-Based Simulations: Case Study of the 2019 Mw 4.9 Le Teil Earthquake, France. (Oral #1247)
+        </em>
+        40th General Assembly of the European Seismological Commission (ESC2026),
+        September 6–11, 2026, Istanbul, Turkey.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2025).
+        <em>
+          Near-Fault Ground Motion Generated by a Kinematically Constrained Dynamic Rupture Model
+          for an Extremely Shallow Earthquake in Southeastern France.
+        </em>
+        American Geophysical Union (AGU) Fall Meeting 2025,
+        December 15–19, 2025, New Orleans, USA.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2025).
+        <em>
+          Near-Fault Ground Motion Prediction for a Shallow Earthquake in Southeastern France. (Extended Abstract)
+        </em>
+        Geo-INQUIRE Sicily Summer School 2025, October 16–23, 2025, Aci Castello, Italy.
+        <a href="https://doi.org/10.13127/misc/99/32" target="_blank" rel="noopener noreferrer">https://doi.org/10.13127/misc/99/32</a>.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Hok, S., Causse, M., Gélis, C., &amp; Cornou, C. (2024).
+        <em>
+          Near-Fault Ground Motion Prediction, Site Effects, and Wave Propagation
+          at Regional Scale for a Shallow Earthquake in Southeastern France. (Poster)
+        </em>
+        Numerical Modeling of Earthquake Motions: Waves and Ruptures (NMEM) 2024 Workshop,
+        June 23–27, 2024, Smolenice Castle, Slovakia.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong>, Gabriel, A. A., &amp; Moorkamp, M. (2023).
+        <em>
+          Physics-Based Ground Motion Simulation for the 2017 Mw 6.5 Botswana
+          Intraplate Earthquake. (Poster)
+        </em>
+        Seismological Society of America (SSA) 2023 Future Directions: Physics-Based Ground Motion Modelling,
+        October 10–13, 2023, Vancouver, Canada.
+      </div>
+
+      <div class="publication">
+        Grasby, S. E., Ansari, S. M., Bryant, R., Calahorrano-Di Patre, A.,
+        Chen, Z., Craven, J. A., Dettmer, J., Gilbert, H., Hanneson, C.,
+        Harris, M., Hormozzade, F., Liu, J., Montezadian, D., Muhammad, M.,
+        Russell, J. K., Salvage, R. O., Savard, G., <strong>Su, H.</strong>,
+        Tschirhart, V., Unsworth, M. J., Vigouroux-Caillibot, N.,
+        Williams-Jones, G., &amp; Williamson, A. R. (2020).
+        <em>
+          The Garibaldi Volcanic Belt geothermal energy project –
+          Mount Meager 2019 field program. (Project Report)
+        </em>
+        Geological Survey of Canada,
+        <a href="https://doi.org/10.4095/326565" target="_blank" rel="noopener noreferrer">Open File 8732</a>.
+      </div>
+
+      <div class="publication">
+        Gilbert, H., <strong>Su, H.</strong>, Dettmer, J., &amp; Grasby, S. E. (2019).
+        <em>
+          A novel nodal seismic investigation into the Mt. Meager geothermal system. (Poster #T21F-0405)
+        </em>
+        American Geophysical Union (AGU) Fall Meeting 2019, December 9–13, 2019, San Francisco, USA.
+      </div>
+
+      <div class="publication">
+        <strong>Su, H.</strong> (2019).
+        <em>
+          Structure Imaging in the Area of Mt. Meager: Final Report and Reflection. (Undergraduate Research Report)
+        </em>
+        Program for Undergraduate Research Experience (PURE), University of Calgary, Alberta, Canada, pp. 1–7.
+      </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards">
+      <h2>Honors &amp; Awards</h2>
+
+      <div class="award">
+        <span class="award-year">2024</span> —
+        Recipient of the <strong>Best PhD Student Poster Award</strong> (1st among 60 students, 500 EUR),
+        Institut de Radioprotection et de Sûreté Nucléaire (IRSN).
+      </div>
+
+      <div class="award">
+        <span class="award-year">2022–2023</span> —
+        Recipient of the <strong>LMU Study Scholarship</strong> (6,500 EUR),
+        funded by the Federal State of Bavaria.
+      </div>
+
+      <div class="award">
+        <span class="award-year">2020</span> —
+        Recipient of the <strong>IDEAS Fund</strong> (2,500 CAD),
+        Faculty of Science, University of Calgary.
+      </div>
+
+      <div class="award">
+        <span class="award-year">2019–2020</span> —
+        <strong>Dean's List</strong>, Department of Geoscience,
+        University of Calgary, GPA 3.94/4.00.
+      </div>
+
+      <div class="award">
+        <span class="award-year">2019</span> —
+        Recipient of the <strong>PURE Research Fund</strong> (6,000 CAD),
+        Office of the Provost, University of Calgary.
+      </div>
+    </section>
+
+    <!-- Teaching, Leadership & Outreach -->
+    <section id="leadership">
+      <h2>Teaching, Leadership &amp; Outreach</h2>
+
+      <ul>
+        <li>
+          <strong>2025–2026 — PhD Delegate:</strong>
+          Representing doctoral researchers at the ISTerre Lab, Université Grenoble Alpes, Grenoble.
+        </li>
+        <li>
+          <strong>2025 — Teaching:</strong>
+          Led field survey Electrical Resistivity Tomography (ERT) practicals for Geotechnical Engineering MSc students (INP Grenoble).
+        </li>
+        <li>
+          <strong>2018–2020 — Mentoring &amp; Outreach:</strong>
+          Science Mentorship Program mentor, Science Fair Speaker, and Orientation Leader at the University of Calgary.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Training -->
+    <section id="training">
+      <h2>Certificates &amp; Training</h2>
+
+      <ul>
+        <li>
+          <strong>2025</strong> —
+          End-to-End LLM Bootcamp, Teratec CEA and NVIDIA Corporation,
+          Bruyères-le-Châtel, France.
+        </li>
+
+        <li>
+          <strong>2024</strong> —
+          Français Langue Étrangère – Niveau A2,
+          Centre Universitaire d'Études Françaises,
+          Université Grenoble Alpes, France.
+        </li>
+
+        <li>
+          <strong>2024</strong> —
+          Prise en main du calculateur Topaze,
+          TGCC CEA (Très Grand Centre de Calcul du CEA).
+        </li>
+
+        <li>
+          <strong>2021</strong> —
+          Certificate of Participation,
+          2nd PRACE Advanced Training on HPC for Computational Seismology,
+          HLRS, Stuttgart, Germany.
+        </li>
+
+        <li>
+          <strong>2020</strong> —
+          Certificate of Participation,
+          IRIS Seismology Skill Building Workshop,
+          IRIS &amp; Miami University, USA.
+        </li>
+
+        <li>
+          <strong>2017</strong> —
+          National Computer Rank Examination,
+          Level 4 Certificate (Highest),
+          Ministry of Education of China.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <div class="skill-group">
+        <strong>Geophysical Modelling &amp; Inverse Methods</strong>
+        Physics-Based Dynamic Rupture (SeisSol) · Stochastic Kinematic Rupture ·
+        3D Unstructured Tetrahedral Meshing · Strong Ground Motion Simulation ·
+        GMM Benchmarking · Site Effects · Bayesian Inference Frameworks ·
+        1D Traveltime Tomography · PSD Analysis
+      </div>
+
+      <div class="skill-group">
+        <strong>Computing, HPC &amp; AI</strong>
+        Python · MATLAB · C · C++ · Bash / Linux Shell Scripting ·
+        HPC Supercomputing (TGCC CEA Topaze, HLRS Stuttgart) · AI / LLM Workflows
+      </div>
+
+      <div class="skill-group">
+        <strong>Field Operations</strong>
+        Portable Seismic Station Deployments · Distributed Acoustic Sensing (DAS) Fiber Deployment ·
+        Electrical Resistivity Tomography (ERT) Surveys
+      </div>
+
+      <div class="skill-group">
+        <strong>Languages</strong>
+        Chinese (Native) · English (C2) · German (B1) · French (A2)
+      </div>
+
+      <div class="skill-group">
+        <strong>Other</strong>
+        EU Driver's License
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <p>
+        I am always happy to connect with researchers, students, and colleagues
+        interested in earthquake science, computational seismology,
+        physics-based ground motion modelling, and HPC.
+      </p>
+
+      <p style="margin-top: 15px;">
+        <strong>Email:</strong>
+        <a href="mailto:hongyi.su@asnr.fr">hongyi.su@asnr.fr</a>
+        <br>
+
+        <strong>Academic Email:</strong>
+        <a href="mailto:hongyi.su@univ-grenoble-alpes.fr">
+          hongyi.su@univ-grenoble-alpes.fr
+        </a>
+      </p>
+
+      <p style="margin-top: 15px;">
+        <strong>Office:</strong><br>
+        Bureau 352, Risk Team, ISTerre<br>
+        1381, rue de la Piscine<br>
+        38610 Gières, France
+      </p>
+    </section>
 
   </main>
 
   <!-- Footer -->
-
   <footer>
     © 2026 Hongyi Su · Personal Academic Website
   </footer>
